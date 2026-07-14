@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/common.css" />
+  </head>
+  <body>
+    <header class="page_header">
+      <nav>
+        <ul>
+          <li>
+            <a href="https://mail.google.com/">Gmail</a>
+          </li>
+          <li>
+            <a href="https://images.google.com/">Images</a>
+          </li>
+          <li>
+            <a href="https://labs.google/" class="icon flask">
+              <span class="blind">Labs</span>
+            </a>
+          </li>
+          <li>
+            <a href="" class="icon menu">
+              <span class="blind">Menu</span>
+            </a>
+          </li>
+          <li>
+            <a href="" class="icon profile">
+              <span class="blind">My Account</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <h1 class="logo">Google</h1>
+    <main class="page_main">
+      <div class="search_container">
+        <i class="icon search"></i>
+        <input
+          type="text"
+          name="search_engine"
+          id="search_engine"
+          placeholder="Search Goole or type a URL"
+        />
+        <button type="button" class="icon mic">
+          <span class="blind">Mic</span>
+        </button>
+        <button type="button" class="icon lens">
+          <span class="blind">Lens</span>
+        </button>
+        <a
+          href="https://www.google.com/search?sourceid=chrome&udm=50&aep=42&source=chrome.crn.rb"
+          class="ai_mode"
+          >AI Mode</a
+        >
+      </div>
+      <div class="shortcut_container">
+        <button type="add_shortcut">
+          <i class="icon"></i>
+          <span>Add shortcut</span>
+        </button>
+      </div>
+
+      <form class="shortcut_modal" hidden>
+        <h1>Add Shortcut</h1>
+
+        <label for="shortcut_name">Name</label>
+        <input type="text" id="shortcut_name" />
+        <label for="shortcut_url">URL</label>
+        <input type="text" id="shortcut_url" />
+
+        <div class="shortcut_button">
+          <button type="button">Cancel</button>
+          <button type="submit">Done</button>
+        </div>
+      </form>
+    </main>
+
+    <!-- <div class="TEST"></div>
+  </body>
+</html>
+-->
+    <script>
+      const aiMode = document.querySelector(".ai_mode");
+      aiMode.addEventListener("mouseenter", () => {
+        aiMode.style.border = "2px solid orange";
+      });
+
+      aiMode.addEventListener("mouseleave", () => {
+        aiMode.style.border = "none";
+      });
+
+      const shortcutButton = document.querySelector(".add_shortcut");
+
+      // ai mode에 커서 가져다대면 보더가 무지개색으로 바뀌는거 (넘어려움 몬해~)
+      // (Q: ai mode에 아이콘 넣은거 왜 안되는지)
+      // 메뉴 누르면 팝업 모달 뜨는거
+      // 어카운트 누르면 팝업 모달 뜨는거
+      //숏컷 누르면 팝업 모달 뜨는거
+    </script>
+  </body>
+</html>
